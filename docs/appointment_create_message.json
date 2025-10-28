@@ -1,0 +1,9 @@
+{
+  "user_id": 123,
+  "appointment_id": 321,
+  "appointment_time_utc": "2025-10-27 14:30:00",
+  "booked_with_coverage": true,
+  "doctor_id": 678,
+  "duration": "3600"
+}
+
